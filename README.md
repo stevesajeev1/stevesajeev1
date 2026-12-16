@@ -1,37 +1,25 @@
-<h1 align="center">Hi, guys! <img src="https://raw.githubusercontent.com/stevesajeev1/stevesajeev1/main/assets/wave.gif" width="28px" alt="👋"></h1>
+<h3>Hey there <img src="./assets/wave.gif" align="absmiddle" width="24px" alt="👋"> I'm Steve</h3>
 
-<p align="center">
-    <b>Welcome to my page!</b><br><br>
-    <i>
-        I'm Steve.<br>
-        CS Student at the University of Florida.<br>
-        Open to collaborating on interesting and innovative projects.<br>
-    </i><br>
-    <a href="https://www.linkedin.com/in/stevesajeev">
-        <img src="https://img.shields.io/badge/LinkedIn-blue?style=flat-square&logo=linkedin" alt="Linkedin">
-    </a>
-</p>
+🎓 I'm a Computer Science student at the University of Florida (May 2028)
 
-### Languages
-[![Python](https://img.shields.io/badge/python-black?style=for-the-badge&logo=python)](https://github.com/stevesajeev1)
-[![JavaScript](https://img.shields.io/badge/javascript-black?style=for-the-badge&logo=javascript)](https://github.com/stevesajeev1)
-[![Java](https://img.shields.io/badge/java-black?style=for-the-badge&logo=openjdk)](https://github.com/stevesajeev1)
-[![C++](https://img.shields.io/badge/c++-black?style=for-the-badge&logo=cplusplus)](https://github.com/stevesajeev1)
+🏢 Intern @ <strong>Chicago Trading Company</strong>, <strong>Stripe</strong>, <strong>Capital One</strong>, and <strong>CACI</strong> 
 
-### Technologies & Frameworks
-[![React](https://img.shields.io/badge/react-black?style=for-the-badge&logo=react)](https://github.com/stevesajeev1)
-[![HTML5](https://img.shields.io/badge/html5-black?style=for-the-badge&logo=html5)](https://github.com/stevesajeev1)
-[![CSS3](https://img.shields.io/badge/css3-black?style=for-the-badge&logo=css3)](https://github.com/stevesajeev1)
+💻 I help build stuff like:
+- [ufcsu.org](https://ufcsu.org) – helping shape computing @ UF
+- [swamphacks.com](https://swamphacks.com/) – UF's flagship hackathon
 
-### OS
-[![Windows](https://img.shields.io/badge/Windows-black?style=for-the-badge&logo=Windows)](https://github.com/stevesajeev1)
+🔧 Tech I like working with:
 
-### STATS
+`golang` `java` `c++` `python` `typescript` `svelte` `react` `docker` 
 
-![Steve's GitHub stats](https://github-readme-stats-five-inky-71.vercel.app/api?username=stevesajeev1&show_icons=true&theme=onedark)
+Reach me on [linkedin](https://www.linkedin.com/in/stevesajeev/) – always down to chat!
 
+📄 [𝚁𝙴𝚂𝚄𝙼𝙴](./assets/Resume%2010.19.2026.pdf)
 
-![Top Langs](https://github-readme-stats-five-inky-71.vercel.app/api/top-langs/?username=stevesajeev1&layout=compact)
+<details>
+<summary><strong>STATS</strong></summary>
+
+![Stats](./assets/stats.svg)
 
 <!--START_SECTION:waka-->
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-7.88%20million%20lines%20of%20code-blue?style=flat)
@@ -47,3 +35,4 @@ No Activity Tracked This Week
 
 
 <!--END_SECTION:waka-->
+</details>
