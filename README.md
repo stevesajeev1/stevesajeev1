@@ -34,23 +34,7 @@
 ![Top Langs](https://github-readme-stats-five-inky-71.vercel.app/api/top-langs/?username=stevesajeev1&layout=compact)
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-980%20hrs%206%20mins-blue?style=flat)
-
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-28%20mins-blue?style=flat)
-
-![Profile Views](http://img.shields.io/badge/Profile%20Views-2-blue?style=flat)
-
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-7.90%20million%20lines%20of%20code-blue?style=flat)
-
-**I'm an Early 🐤** 
-
-```text
-🌞 Morning                819 commits         ██████░░░░░░░░░░░░░░░░░░░   23.83 % 
-🌆 Daytime                1234 commits        █████████░░░░░░░░░░░░░░░░   35.90 % 
-🌃 Evening                1074 commits        ████████░░░░░░░░░░░░░░░░░   31.25 % 
-🌙 Night                  310 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.02 % 
-```
-
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-7.88%20million%20lines%20of%20code-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
@@ -58,20 +42,8 @@
 🕑︎ Time Zone: America/New_York
 
 💬 Programming Languages: 
-Bash                     8 mins              █████████████████████████   98.17 % 
-TypeScript               0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.83 % 
+No Activity Tracked This Week
 ```
 
-🤖 **AI Coding This Week** 
 
-```text
-No AI Coding Activity Tracked This Week
-```
-
-**Timeline**
-
-![Lines of Code chart](https://raw.githubusercontent.com/stevesajeev1/stevesajeev1/main/assets/bar_graph.png)
-
-
- Last Updated on 01/11/2026 03:48:49 UTC
 <!--END_SECTION:waka-->
