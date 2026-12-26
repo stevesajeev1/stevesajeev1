@@ -32,11 +32,7 @@ Reach me on [linkedin](https://www.linkedin.com/in/stevesajeev/) – always down
 🕑︎ Time Zone: America/New_York
 
 💬 Programming Languages: 
-Markdown                 54 mins             ████████████████████░░░░░   80.25 % 
-YAML                     8 mins              ███░░░░░░░░░░░░░░░░░░░░░░   13.07 % 
-Makefile                 1 min               █░░░░░░░░░░░░░░░░░░░░░░░░   02.38 % 
-Go                       1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   01.57 % 
-Bash                     1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   01.56 % 
+No Activity Tracked This Week
 ```
 
 
